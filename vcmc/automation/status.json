@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-10-31T23:41:58.921Z",
+  "updatedAt": "2026-12-08T20:58:33.466Z",
   "automation": {
     "owner": "github-actions",
     "mode": "release",
@@ -16,24 +16,25 @@
       "minimumVersion": "1.26.60",
       "maximumVersion": "1.26.69"
     },
-    "sourceSha": "875deaff9cef3db7f160cd5c6bac8e879c259656",
+    "sourceSha": "0fb15e4c74014cc550cf8e82268a6d15b5758584",
     "provenance": "production_source"
   },
   "check": {
-    "id": 41253471787,
-    "url": "https://github.com/narucreations1-hub/vcmc-app/actions/runs/41253471787",
-    "updatedAt": "2026-10-31T23:41:58.921Z",
+    "id": 48159445184,
+    "url": "https://github.com/narucreations1-hub/vcmc-app/actions/runs/48159445184",
+    "updatedAt": "2026-12-08T20:58:33.466Z",
     "conclusion": "failure",
-    "classification": "unknown",
+    "classification": "engine_update_required",
     "realmLab": {
-      "status": "skipped",
-      "required": false,
+      "status": "blocked",
+      "required": true,
       "jobs": {
         "realm-lab-source": "skipped",
         "realm-lab-build": "skipped",
         "realm-lab": "skipped",
         "realm-lab-persist": "skipped"
-      }
+      },
+      "detail": "Falta completar la entrada al Realm y la recepción de paquetes VCMC del candidato."
     }
   },
   "run": {
@@ -41,7 +42,7 @@
     "url": "https://github.com/narucreations1-hub/vcmc-app/actions/runs/33990319354",
     "correlationId": "realm-production-delivery-20260905",
     "createdAt": "2026-09-05T21:26:05.620Z",
-    "updatedAt": "2026-10-31T23:41:58.921Z",
+    "updatedAt": "2026-12-08T20:58:33.466Z",
     "status": "completed",
     "conclusion": "failure",
     "minecraft": {
@@ -87,27 +88,28 @@
     }
   },
   "candidate": {
-    "id": 33990319354,
-    "url": "https://github.com/narucreations1-hub/vcmc-app/actions/runs/33990319354",
-    "createdAt": "2026-09-05T21:26:05.620Z",
-    "updatedAt": "2026-09-05T21:26:05.620Z",
+    "id": 48159445184,
+    "url": "https://github.com/narucreations1-hub/vcmc-app/actions/runs/48159445184",
+    "createdAt": "2026-12-08T20:58:33.466Z",
+    "updatedAt": "2026-12-08T20:58:33.466Z",
     "status": "completed",
     "conclusion": "failure",
     "minecraft": {
-      "version": "1.26.45",
-      "protocol": 2169
+      "version": "1.26.70",
+      "protocol": 2259
     },
-    "sourceSha": "fabc8005c6af8f05c38f9c025021476760a1eb1d",
-    "buildNumber": 116,
+    "sourceSha": "0fb15e4c74014cc550cf8e82268a6d15b5758584",
+    "buildNumber": null,
     "realmLab": {
-      "status": "passed",
+      "status": "blocked",
       "required": true,
       "jobs": {
-        "realm-lab-source": "success",
-        "realm-lab-build": "success",
-        "realm-lab": "success",
-        "realm-lab-persist": "success"
-      }
+        "realm-lab-source": "skipped",
+        "realm-lab-build": "skipped",
+        "realm-lab": "skipped",
+        "realm-lab-persist": "skipped"
+      },
+      "detail": "Falta completar la entrada al Realm y la recepción de paquetes VCMC del candidato."
     }
   },
   "app": {
@@ -178,13 +180,13 @@
     "updatedAt": "2026-09-05T23:12:16.218Z"
   },
   "scheduler": {
-    "shouldBuild": false,
-    "deliver": false,
+    "shouldBuild": true,
+    "deliver": true,
     "retryPending": false,
     "retryRunId": null,
-    "reason": "unchanged",
-    "checkedAt": "2026-10-28T19:25:59.496Z",
-    "sourceSha": "a7e60a2a694066c4d2dcd473cb309c3b8f17b388",
-    "upstreamKey": ""
+    "reason": "new_engine_candidate",
+    "checkedAt": "2026-12-08T20:57:24.147Z",
+    "sourceSha": "0fb15e4c74014cc550cf8e82268a6d15b5758584",
+    "upstreamKey": "v1.64.0:50defa730ee5f2e77ad2bf3973d3bdc9a3ac05ba"
   }
 }
