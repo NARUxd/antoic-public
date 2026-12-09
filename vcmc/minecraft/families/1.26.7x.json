@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "family": {
+    "label": "1.26.7x",
+    "minimumVersion": "1.26.70",
+    "maximumVersion": "1.26.79"
+  },
+  "protocols": [
+    {
+      "version": "1.26.70",
+      "protocol": 2259,
+      "codecProtocol": 2259
+    }
+  ]
+}
