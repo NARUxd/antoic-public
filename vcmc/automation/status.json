@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-09T05:35:03.957Z",
+  "updatedAt": "2026-12-09T19:22:37.676Z",
   "automation": {
     "owner": "github-actions",
     "mode": "release",
@@ -8,33 +8,32 @@
   },
   "production": {
     "current": {
-      "version": "1.26.60",
-      "protocol": 2225
+      "version": "1.26.70",
+      "protocol": 2259
     },
     "family": {
-      "label": "1.26.6x",
-      "minimumVersion": "1.26.60",
-      "maximumVersion": "1.26.69"
+      "label": "1.26.7x",
+      "minimumVersion": "1.26.70",
+      "maximumVersion": "1.26.79"
     },
-    "sourceSha": "0fb15e4c74014cc550cf8e82268a6d15b5758584",
+    "sourceSha": "572657cf0a99604932f2ae00a5f4285a21a6b591",
     "provenance": "production_source"
   },
   "check": {
-    "id": 48236820640,
-    "url": "https://github.com/narucreations1-hub/vcmc-app/actions/runs/48236820640",
-    "updatedAt": "2026-12-09T05:35:03.957Z",
+    "id": 48384755895,
+    "url": "https://github.com/narucreations1-hub/vcmc-app/actions/runs/48384755895",
+    "updatedAt": "2026-12-09T19:22:37.676Z",
     "conclusion": "failure",
-    "classification": "engine_update_required",
+    "classification": "unchanged",
     "realmLab": {
-      "status": "blocked",
-      "required": true,
+      "status": "skipped",
+      "required": false,
       "jobs": {
         "realm-lab-source": "skipped",
         "realm-lab-build": "skipped",
         "realm-lab": "skipped",
         "realm-lab-persist": "skipped"
-      },
-      "detail": "Falta completar la entrada al Realm y la recepción de paquetes VCMC del candidato."
+      }
     }
   },
   "run": {
@@ -42,7 +41,7 @@
     "url": "https://github.com/narucreations1-hub/vcmc-app/actions/runs/33990319354",
     "correlationId": "realm-production-delivery-20260905",
     "createdAt": "2026-09-05T21:26:05.620Z",
-    "updatedAt": "2026-12-09T05:35:03.957Z",
+    "updatedAt": "2026-12-09T19:22:37.676Z",
     "status": "completed",
     "conclusion": "failure",
     "minecraft": {
@@ -180,13 +179,13 @@
     "updatedAt": "2026-09-05T23:12:16.218Z"
   },
   "scheduler": {
-    "shouldBuild": true,
-    "deliver": true,
+    "shouldBuild": false,
+    "deliver": false,
     "retryPending": false,
     "retryRunId": null,
-    "reason": "candidate_recheck_due",
-    "checkedAt": "2026-12-09T05:33:54.428Z",
-    "sourceSha": "0fb15e4c74014cc550cf8e82268a6d15b5758584",
-    "upstreamKey": "v1.64.0:50defa730ee5f2e77ad2bf3973d3bdc9a3ac05ba"
+    "reason": "candidate_no_longer_required",
+    "checkedAt": "2026-12-09T19:21:55.613Z",
+    "sourceSha": "572657cf0a99604932f2ae00a5f4285a21a6b591",
+    "upstreamKey": ""
   }
 }
