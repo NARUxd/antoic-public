@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-13T01:30:59.389Z",
+  "updatedAt": "2026-12-13T14:59:26.034Z",
   "automation": {
     "owner": "github-actions",
     "mode": "release",
@@ -20,9 +20,9 @@
     "provenance": "production_source"
   },
   "check": {
-    "id": 49051315860,
-    "url": "https://github.com/narucreations1-hub/vcmc-app/actions/runs/49051315860",
-    "updatedAt": "2026-12-13T01:30:59.389Z",
+    "id": 49124652967,
+    "url": "https://github.com/narucreations1-hub/vcmc-app/actions/runs/49124652967",
+    "updatedAt": "2026-12-13T14:59:26.034Z",
     "conclusion": "failure",
     "classification": "unchanged",
     "realmLab": {
@@ -41,7 +41,7 @@
     "url": "https://github.com/narucreations1-hub/vcmc-app/actions/runs/33990319354",
     "correlationId": "realm-production-delivery-20260905",
     "createdAt": "2026-09-05T21:26:05.620Z",
-    "updatedAt": "2026-12-13T01:30:59.389Z",
+    "updatedAt": "2026-12-13T14:59:26.034Z",
     "status": "completed",
     "conclusion": "failure",
     "minecraft": {
@@ -184,7 +184,7 @@
     "retryPending": false,
     "retryRunId": null,
     "reason": "candidate_no_longer_required",
-    "checkedAt": "2026-12-13T01:30:11.297Z",
+    "checkedAt": "2026-12-13T14:58:44.363Z",
     "sourceSha": "572657cf0a99604932f2ae00a5f4285a21a6b591",
     "upstreamKey": ""
   }
