@@ -1,6 +1,6 @@
 # Política de Privacidad de VCMC
 
-**Última actualización:** 29 de agosto de 2026
+**Última actualización:** 22 de diciembre de 2026
 
 **Aplicable a:** VCMC 2.2 para Android, iOS y Windows
 
@@ -116,6 +116,7 @@ VCMC utiliza el micrófono, dispositivos de reproducción, red, almacenamiento l
 Para sostener el proyecto, la App puede usar:
 
 * **Google AdMob:** anuncios, medición publicitaria y, cuando exista consentimiento, personalización. Puede tratar el identificador publicitario, IP, información aproximada del dispositivo y eventos de anuncios.
+* **Liftoff Monetize (Vungle):** anuncios mostrados a través de AdMob. Puede tratar el identificador publicitario, IP, información del dispositivo y eventos de anuncios.
 * **Plataforma de consentimiento de Google:** solicitar y guardar las opciones publicitarias aplicables a la región.
 * **Firebase Analytics:** eventos de uso y datos técnicos seudónimos para medir estabilidad y mejorar funciones.
 * **Firebase Cloud Messaging:** generar un token de entrega y suscribir la App al canal general de VCMC. Las reacciones se asocian con un identificador aleatorio y se conservan mientras exista la notificación relacionada.
@@ -135,6 +136,7 @@ Si el usuario decide apoyar el proyecto mediante Patreon, Patreon trata el pago 
 **No vendemos datos personales.** Podemos comunicar o permitir el tratamiento de la información estrictamente necesaria a:
 
 * Google: Firebase, Analytics, AdMob, consentimiento, notificaciones y Google Play.
+* Liftoff (Vungle): anuncios mostrados a través de AdMob.
 * Apple: App Store, servicios del sistema, notificaciones y reconocimiento de voz, cuando corresponda.
 * Microsoft/Minecraft: inicio de sesión y conexión a Realms.
 * Proveedores de alojamiento y conectividad de la infraestructura oficial.
