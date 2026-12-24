@@ -1,8 +1,8 @@
 # Política de Privacidad de VCMC
 
-**Última actualización:** 22 de diciembre de 2026
+**Última actualización:** 23 de diciembre de 2026
 
-**Aplicable a:** VCMC 2.2 para Android, iOS y Windows
+**Aplicable a:** VCMC 2.2 y versiones posteriores para Android, iOS y Windows
 
 ## 1. Introducción
 
@@ -38,6 +38,18 @@ VCMC y los proveedores que intervienen pueden tratar dirección IP, tiempos de c
 
 La App guarda localmente datos como Gamertag, idioma, servidores recientes, volúmenes por jugador, accesos rápidos, estado premium y dispositivos de entrada o salida seleccionados. Permanecen hasta que el usuario los cambie, borre los datos de la App o la desinstale.
 
+### E. Lista de servidores
+
+VCMC muestra una lista pública de servidores de Minecraft que la comunidad agrega. Se puede ver sin iniciar sesión.
+
+Para publicar un servidor hay que iniciar sesión con Microsoft. La App envía a la infraestructura oficial una prueba de identidad emitida por Minecraft, que solo sirve para confirmar qué cuenta publica. No enviamos la contraseña ni los tokens de acceso de Microsoft.
+
+Guardamos el nombre, la descripción, el idioma, la edición y la dirección (IP o dominio y puerto) del servidor, además del Gamertag y el identificador de Xbox de quien lo publicó. Cualquiera puede ver los datos del servidor, cuántas personas juegan y cuántas usan voz. La dirección se muestra al tocar «Entrar». El Gamertag de quien lo publicó no aparece en la lista.
+
+El dueño puede editar o borrar su servidor desde la App. Si el servidor pasa 90 días apagado, se borra solo. Si se bloquea a alguien por incumplir los Términos, conservamos su identificador de Xbox para mantener el bloqueo.
+
+Cuando alguien reporta un servidor guardamos el servidor, el motivo, la fecha y un código abreviado que evita contar dos veces a la misma persona. No guardamos su dirección IP junto al reporte. Conservamos los reportes mientras sean necesarios para moderar la lista.
+
 ## 3. Micrófono, voz y rutas de audio
 
 VCMC solicita acceso al micrófono para capturar y transmitir voz en tiempo real. Según la sala, compatibilidad y configuración, el audio puede viajar mediante:
@@ -65,6 +77,12 @@ VCMC permite iniciar manualmente una grabación. Cuando el usuario pulsa grabar,
 Los archivos **no se suben automáticamente** a Antoic. Permanecen en el dispositivo hasta que el usuario los elimine y solo se comparten o exportan cuando este lo solicita.
 
 **Silenciar la transmisión no equivale a detener una grabación.** Si una grabación está activa, la pista del micrófono propio puede seguir capturándose localmente aunque el usuario esté silenciado dentro de la llamada.
+
+### Grabación de video en Android
+
+Cuando el usuario pulsa grabar video, Android muestra su propia ventana de permiso y la App empieza a grabar solo si el usuario acepta. El video incluye la imagen de la pantalla, el sonido del juego, las voces de la sala y el micrófono propio, aunque el usuario esté silenciado. Si se graba toda la pantalla, también pueden aparecer notificaciones u otras aplicaciones.
+
+Mientras se graba hay una notificación visible. La grabación termina cuando el usuario la detiene, sale de la sala o la corta desde Android. El video se guarda en la galería del dispositivo (Películas/VCMC) y no se envía a Antoic. Solo se comparte si el usuario lo decide.
 
 Otros participantes pueden utilizar VCMC u otras herramientas para grabar. Antes de grabar o compartir una conversación, el usuario debe obtener los consentimientos exigidos y cumplir las leyes aplicables.
 
@@ -95,6 +113,7 @@ VCMC solo solicita o declara permisos necesarios para las funciones disponibles 
 * **Superposición (`SYSTEM_ALERT_WINDOW`):** mostrar la burbuja flotante para silenciar, ensordecer o controlar VCMC sobre el juego.
 * **Notificaciones (`POST_NOTIFICATIONS`):** mostrar el servicio activo, controles y avisos de VCMC.
 * **Red e internet:** conectar con salas, relays, proveedores de voz, Realms y servicios necesarios.
+* **Captura de pantalla (`FOREGROUND_SERVICE_MEDIA_PROJECTION`):** grabar un video de la partida solo cuando el usuario lo pide y acepta la ventana de Android.
 * **Bloqueo de activación y exclusión opcional de batería:** reducir interrupciones de la llamada mientras la App está en segundo plano.
 
 ### iOS
